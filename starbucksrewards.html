@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>      
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/webfont/1.6.28/webfontloader.js"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <style>
+        *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+.overall{
+height:100vh;
+width:99vw;
+position:relative;
+overflow:auto;
+}
+header{
+height:15%;
+width:100%;
+
+}
+nav{
+
+height:100%;
+width:100%;
+display:flex;
+justify-content:space-between;
+}
+.leftnav{
+height:100%;
+width:33%;
+color:grey;
+display:flex;
+justify-content:center;
+align-items:center;
+gap:12%;
+}
+
+ul{
+
+list-style-type:none;
+display:flex;
+gap:10px;
+
+}
+a{
+text-decoration:none;
+color:black;
+font-family:Roboto;
+font-weight:bold;
+}
+a:hover{
+color:#0C852D;
+}
+.rightnav{
+height:100%;
+width:30%;
+
+display:flex;
+justify-content:space-around;
+align-items:center;
+gap:10px;
+}
+p{
+font-family:calibri;
+font-weight:bold;
+font-size:18px;
+color:#37423A;
+}
+header>p:hover{
+color:#0C852D;
+}
+i{
+font-size:20px;
+
+}
+i:hover{
+color:#0C852D;
+}
+
+button{
+height:33px;
+width:73px;
+font-family:calibri;
+font-weight:bold;
+font-size:18px;
+color:#37423A;
+background-color:transparent;
+border-radius:30px;
+outline:none;
+border:1px solid #37423A;
+
+}
+button:hover{
+background:lightgrey;
+}
+.joinbutton{
+height:33px;
+width:90px;
+background:black;
+color:white;
+font-family:calibri;
+font-weight:bold;
+font-size:18px;
+margin-left:10px;
+}
+.joinbutton:hover{
+background:#37423A;
+}
+.map{
+display:flex;
+gap:5px;
+}
+
+.starbucks{
+    height:10%;
+    width:100%;
+    background-color:rgb(8, 59, 8);
+    /* font-size:20px; */
+    color:white;
+    padding:19px;
+
+}
+
+.a1{
+     padding:20px;
+     background-color:transparent;
+     color:white;
+     display:none;
+}
+.a1:hover{
+    background-color:black;
+}
+.coffee{
+    height:70vh;
+    width:100%;
+    background-color: rgb(236, 227, 216);
+    display:flex;
+}
+
+.a2{
+height:100%;
+width:50%;
+
+color:rgb(22, 87, 22);
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+
+}
+.a2>h2{
+color:rgb(22, 87, 22);
+font-family: "Lilex", monospace;
+font-size:50px;
+
+}
+.a2>p{
+color:rgb(22, 87, 22);
+font-size:20px;
+font-family:Titillium Web;
+line-height:40px;
+
+
+}
+.a2>button{
+width:190px;
+height:40px;
+color:white;
+font-size:19px;
+/* border:1px solid white; */
+margin-top:25px;
+background-color:rgb(22, 87, 22) ;
+
+}
+.img1{
+    background-image:url(./image\ 1.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    height:70vh;
+    width:50%;
+    
+}
+.getting{
+     
+margin-top:2%;
+width:100%;
+height:23%;
+color:black;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+}
+.numbers{
+    margin-top:2%;
+width:100%;
+height:23%;
+color:black;
+display:flex;
+
+align-items:center;
+justify-content:center;
+    
+}
+/* .cricle{
+  height:30px;
+border:1px solid green;
+    
+} */
+
+.favorites{
+    height:30vh;
+    width:100%;
+    background-color: rgb(244, 249, 249);
+     margin-top:40px;
+}
+.favorites>h3{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    font-size:40px;
+    /* margin-top:40px; */
+}
+.star{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap:80px;
+    font: size 50px;
+}
+.cup{
+    height:60vh;
+    width:100%;
+    background-color:rgb(142, 239, 207);
+    display:flex;
+
+
+}
+.cup2{
+height:100%;
+width:50%;
+
+color:black;
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+
+}
+.cup2>h2{
+color:black;
+font-family:arial;
+
+font-size:20px;
+word-spacing:2px;
+margin-bottom:25px;
+margin-left:-60px;
+
+
+}
+.cup2>p{
+color:black;
+font-size:15px;
+font-family:Titillium Web;
+line-height:40px;
+}
+.question{
+    margin-left:50px;
+    height:20vh;
+    margin-top:50px;
+}
+.restrictions{
+    background-color: rgb(243, 236, 236);
+    
+    line-height: 40px;
+}
+.restrictions>p{
+    font-size: 15px;
+    color:black;
+    font-weight: none;
+    font-family: "Raleway", sans-serif;
+}
+
+footer{
+height:55%;
+width:100%;
+margin:auto;
+margin-top:50px;
+line-height: 30px;
+
+}
+.lastbefore{
+height:60%;
+width:100%;
+border-top:1px solid lightgrey;
+border-bottom:1px solid lightgrey;
+box-shadow:outside 0px 5px 0px 5px grey ;
+display:flex;
+justify-content:space-evenly;
+}
+footer>i{
+    margin-left:50px;
+}
+
+footer>p{
+    margin-left:50px;
+}
+
+    
+}
+
+
+    </style>
+</head>
+<body>
+    <div class="overall">
+<header>
+<nav>
+<div class="leftnav">
+<img src="logoimg.png" height=50px width=50px style="border-radius:50%;"/>
+<ul>
+<li><a href="./starbucksmenu.html">MENU</a></li>
+<li><a href="">REWARDS</a></li>
+<li><a href="">GIFT CARDS</a></li>
+</ul>
+</div>
+
+<div class="rightnav">
+<div class="map"><i class="fa-solid fa-location-dot"></i>
+<p>Find a store</p></div>
+<div class="buttons">
+<button>Sign in</button>
+<button class="joinbutton">Join now</button></div>
+</div>
+
+</nav>
+</header>
+
+
+<div class="starbucks">
+    <h4>STARBUCKS® REWARDS</h4>
+    <span><button class="a1">Join in the app</button></span>
+</div>
+
+<div class="coffee">
+    <div class="a2">
+        <h2>it's a great day for free coffee</h2>
+        <p>sign up and start enjoying the perks of STARBUCKS® rewards</p>
+        <button>join in the app</button> 
+    
+    </div>
+    <div class="img1"></div>
+</div>
+
+<div class="getting">
+    
+    <h3>Getting started is easy</h3>
+    <p>Earn stars and get rewarded in a few easy steps.</p>
+    
+</div>
+<div class="numbers">
+    <div class="cricle"></div>
+    <div class="app">
+        <h2>Download the starbucks app</h2>
+        <p>join in the app to get access to the full range of starbucks rewards benefits. you can also join online.</p>
+        
+    </div>
+    <div class="cricle"></div>
+    <div class="app">
+        <h2>order and pay how you'd like </h2>
+        <p>use cash,credit/debit card or save some time and pay right through the app. you'll collect stars all ways.<span>learn how</span></p>
+
+    </div>
+    <div class="img"></div>
+        <div class="app">
+            <h2> earn stars,get rewards</h2>
+            <p>as you earn stars,you can redeem them for-like free food,drinks,and more. start redeeming with as little as 25 stars! </p>
+        </div>
+    
+</div>
+
+<div class="favorites">
+    <h3>Get your favorites for free</h3><br><br>
+    <div class="star">
+    <p>25<i class="fa-thin fa-star"></i></p>
+    <p>100<i class="fa-thin fa-star"></i></p>
+    <p>200<i class="fa-thin fa-star"></i></p>
+    <p>300<i class="fa-thin fa-star"></i></p>
+    <p>400<i class="fa-thin fa-star"></i></p>
+    </div></div>
+    <div class="cup">
+    <div class="cup1">
+        <img src="./cup.png" />
+    </div>
+        <div class="cup2">
+        <h2>customize your drink</h2>
+        <p>make your drink just right with an extra espresso shot or a dash of your favorite syrup.</p>
+    </div>
+    </div>
+     <div class="question">
+        <h3>Questions?</h3>
+        <p>we want to help in any way we can.you can ask your barista anytime or we've <br>
+            answeres the most commonly asked terms<span>right over here</span></p>
+     </div>
+     
+    <div class="restrictions">
+        <p>At participating stores. Restrictions apply.</p>
+        <p>1Excludes taxes and gratuities. At participating stores. Some restrictions apply. Flights purchased close to departure may not earn double Stars. Stars and miles may not be earned on purchases of alcohol, Starbucks Cards and Starbucks Card reloads. For details, visit 
+deltastarbucks.com/terms
+.↩
+
+2At participating stores only. Some restrictions apply. Linked Card members will earn 2% Cash Back on the full purchase price of every Qualifying Purchase. Extra Star offer excludes taxes and tips. Stars may not be earned on purchases of alcohol or on reloads of Starbucks Cards that are not registered. For details, visit 
+Terms and Conditions
+. Bank of America, N.A. Member FDIC.↩
+
+3Individuals must link loyalty program accounts to participate in offer. Members with linked accounts will earn: (a) double Starbucks Rewards Stars on Qualifying Starbucks Transactions during Eligible Stays at Participating Marriott Bonvoy Hotels, excluding stays at Homes & Villas by Marriott Bonvoy and The Ritz-Carlton Yacht Collection, and (b) earn 100 Marriott Bonvoy Points upon completion of 3 Qualifying Starbucks Transactions during Marriott Bonvoy Week. Qualifying Starbucks Transactions must be made at U.S. participating Starbucks stores and exclude purchases of alcoholic beverages, Starbucks Card eGifts and physical Starbucks gift. To earn Double Stars, the applicable stay must qualify as an Eligible Stay at a Participating Marriott Bonvoy® Hotel under offer terms and conditions. Other restrictions and exclusions apply. For full offer terms and conditions, visit 
+Starbucks.com/MarriottBonvoy
+. Marriott Bonvoy® and its affiliated brands and hotels are the registered trademarks and/or service marks of Marriott International, Inc. and its affiliates. Used under license from Marriott International, Inc.↩</p>
+  <h3>EARNING STARS</h3>
+  <P>Stars cannot be earned on purchases of alcohol, Starbucks Cards or Starbucks Card reloads.
+
+Earn 1 Star per $1 spent when you scan your member barcode in the app, then pay with cash, credit/debit cards or mobile wallets at participating stores. You can also earn 1 Star per $1 spent when you link a payment method and pay directly through the app.
+
+Earn 2 Stars per $1 spent when you load funds and pay with your digital Starbucks Card in the app. You can also earn 2 Stars per $1 spent when you pay in-person at a participating store with your registered physical Starbucks Card or scan your member barcode in the app, and then use any physical Starbucks Card (regardless of whether it is registered) to complete the purchase.</P>
+ <h3>BENEFITS</h3>
+ <p>Free refills available during same in-store visit only. To qualify for the Birthday Reward, you must have made at least one Star-earning transaction</p>
+
+
+ <h3>TERMS OF USE</h3>
+ <p>For full program details visit 
+starbucks.com/rewards/terms
+.
+
+Starbucks® Rewards benefits are available at participating Starbucks stores. Not all stores have the ability to honor Rewards at this time. Visit the 
+Starbucks Store Locator
+ and search for locations honoring “Redeem Rewards”.</p>
+  <h3>REDEEMING REWARDS</h3>
+  <p>Rewards cannot be redeemed for alcoholic beverages or multi-serve items. You pay the difference for any beverage customization over $1 and/or merchandise item over $20. Not all stores honor tiered Rewards. Select stores redeem 200 Stars for free food or drink items only.</p>
+
+    </div>
+<footer>
+
+<div class="lastbefore">
+
+
+<div class="aboutus">
+<h3>About Us</h3>
+<p>Our Company</p>
+<p>Our Coffee</p>
+<p>About starbucks</p>
+<p>Starbucks Archive</p>
+<p>investor relations</p>
+<p>Customer Service</p>
+<p>Contact Us</p>
+</div>
+
+<div class="careers">
+<h3>Careers</h3>
+<p>Culture and Values</p>
+<p>belonging at Starbucks</p>
+<p>collegeAchievement<br>Plan</p>
+<p>Alumini Community</p>
+<p>U.S.careers</p>
+<p>International careers</p>
+</div>
+
+<div class="socialimpact">
+<h3>Social Impact</h3>
+<p>Communities</p>
+<p>Starbucks foundation</p>
+<p>Sustainability</p>
+<p>Environmental and Social<br>Impact Reporting</p>
+</div>
+<div class="forbusiness">
+<h3>For Business  Partners</h3>
+<p>Landlord Support Center</p>
+<p>Suppliers</p>
+<p>Corporate Gift Card Sales</p>
+<p>Office and Foodservice<br>Coffee</p>
+</div>
+
+<div class="orderpickup">
+<h3>Order and pick Up</h3>
+<p>Orderon the App</p>
+<p>Orderon the Web</p>
+<p>Delivery</p>
+<p>Order and pick up<br>Options</p>
+<p>Explore and Find Coffee<br>for Home</p>
+</div>
+ 
+</div>
+
+
+
+<br>
+<br>
+<br>
+<i class="fa-solid fa-wifi"></i>
+<i class="fa-brands fa-facebook"></i>
+<i class="fa-brands fa-square-pinterest"></i>
+<i class="fa-brands fa-instagram"></i>
+<i class="fa-brands fa-square-youtube"></i>
+<i class="fa-brands fa-square-x-twitter"></i>
+<br>
+<p>Privay Notice</p>
+<p>Consumer Health Privacy notice</p>
+<p>Terms of Use</p>
+<p>Do Not Sell or Share My Personal  Information</p>
+<p>CA Supply Chain Act</p>
+<p>Accessibility</p>
+<p>Cookie Preferences</p>
+<p>� 2025 Starbucks Coffee Company. All rights reserved.</p>
+
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div>
+</body>
+</html>

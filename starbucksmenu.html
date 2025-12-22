@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>      
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/webfont/1.6.28/webfontloader.js"/>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing: border-box;
+        }
+        
+        
+.overall{
+height:100vh;
+width:99vw;
+position:relative;
+overflow:auto;
+}
+header{
+height:20vh;
+width:100%;
+
+}
+nav{
+
+height:20vh;
+width:100%;
+display:flex;
+justify-content:space-between;
+}
+.leftnav{
+height:100%;
+width:33%;
+color:grey;
+display:flex;
+justify-content:center;
+align-items:center; 
+gap:12%;
+}
+
+ul{
+
+list-style-type:none;
+display:flex;
+gap:10px;
+
+}
+a{
+text-decoration:none;
+color:black;
+font-family:Roboto;
+font-weight:bold;
+}
+a:hover{
+color:#0C852D;
+}
+.rightnav{
+height:100%;
+/* width:30%; */
+margin-top:-100px;
+margin-left:500px;
+display:flex;
+justify-content:space-around;
+align-items:center;
+/* gap:10px; */
+}
+p{
+font-family:calibri;
+font-weight:bold;
+font-size:18px;
+color:#37423A;
+}
+p:hover{
+color:#0C852D;
+}
+i{
+font-size:20px;
+
+}
+i:hover{
+color:#0C852D;
+}
+button{
+height:33px;
+width:73px;
+font-family:calibri;
+font-weight:bold;
+font-size:18px;
+color:#37423A;
+background-color:transparent;
+border-radius:30px;
+outline:none;
+border:1px solid #37423A;
+
+
+}
+button:hover{
+background:lightgrey;
+}
+.joinbutton{
+height:33px;
+width:90px;
+background:black;
+color:white;
+font-family:calibri;
+font-weight:bold;
+font-size:18px;
+margin-left:10px;
+}
+.joinbutton:hover{
+background:#37423A;
+}
+.map{
+display:flex;
+gap:5px;
+margin-left:520px;
+margin-top:-100px;
+}
+         nav{
+            height:10vh;
+            width:100%;
+            border-top:1px solid lightgrey;
+            border-bottom:1px solid lightgrey;
+            /* display:flex; */
+            /* justify-content:space-between ; */
+            gap:10px;
+            font-size: 20px;
+             
+
+        }
+        nav li{
+            list-style-type:none;
+        }
+        nav>li>a{
+            text-decoration: none;
+            color:black;
+        }
+        main{
+            height:70vh;
+            /* overflow: auto; */
+            display:flex;
+        }
+        .drinks{
+            height:100%;
+            width:15%;
+            margin-left:10%;
+            line-height:30px;
+        }
+        .imgdrinksmenu{
+            height: 100%;
+            width: 85%;
+            margin-left:10%;
+        
+
+
+        }
+
+        .proteinbever{
+            border:1px solid grey;
+            border-left:none;
+            border-right:none;
+            border-bottom:none;
+        }
+
+
+
+
+
+
+        .fixedbar{
+            height:15vh;
+            width:100%;
+            background:#324232;
+            display:flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .fixedbar>label{
+            color:grey;
+            margin-left: -55px;
+            font-size: 18px;
+        }
+        .fixedbar>select{
+            width: 200px;
+            background-color: transparent;
+            color: white;
+            border-bottom: 1px solid white;
+            border-top:none;
+            border-left:none;
+            border-right:none;
+            font-size:20px;
+        }
+
+
+        footer{
+           height:120%;
+            width:100%;
+            line-height: 1.9;
+
+        }
+        .lastbefore{
+            height:50%;
+            width:100%;
+            border-top:1px solid lightgrey;
+            border-bottom:1px solid lightgrey;
+            display:flex;
+            justify-content:space-evenly;
+            margin-top:750px;
+        }
+
+
+
+        @media and (max-width:575px){
+            
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+.overall{
+height:100vh;
+width:99vw;
+position:relative;
+overflow:auto;
+}
+header{
+height:10%;
+width:100%;
+}
+
+nav{
+
+height:100%;
+width:100%;
+display:flex;
+justify-content:space-between;
+}
+.leftnav{
+height:100%;
+width:100%;
+font-color:grey;
+display:flex;
+justify-content:space-evenly;
+align-items:center;
+gap:1%;
+}
+
+ul{
+
+list-style-type:none;
+display:flex;
+
+
+}
+a{
+text-decoration:none;
+color:black;
+font-family:Roboto;
+font-weight:bold;
+}
+a:hover{
+color:#0C852D;
+}
+.rightnav{
+display:none;
+
+}
+.greatday>button{
+height:35%;
+width:30%;
+}
+ .           
+        }
+
+    </style>
+</head>
+<body>
+    <div class="overall">
+    <header>
+        <div class="leftnav">
+        <img src="logoimg.png" height=50px width=50px style="border-radius:50%;"/>
+        
+        <ul>
+        <li><a href="./starbucksmenu.html">MENU</a></li>
+        <li><a href="./starbucksrewards.html">REWARDS</a></li>
+        <li><a href="">GIFT CARDS</a></li>
+        </ul>
+        </div>
+
+        <div class="rightnav">
+        <div class="map"><i class="fa-solid fa-location-dot"></i>
+        <p>Find a store</p></div>
+        <div class="buttons">
+        <button>Sign in</button>
+        <button class="joinbutton">Join now</button>
+        </div>
+       
+       
+       
+    </header>
+     <nav>
+            <li><a href="">menu</a></li>
+            <li><a href="">fearured</a></li>
+            <li><a href="">previous</a></li>
+            <li><a href="">favorites</a></li>
+        </nav> 
+    <main>
+
+
+        <div class="drinks">
+            <h2>drinks</h2>
+            <p>Protein beverages</p>
+            <p>Hot coffee</p>
+            <p>Cold coffee</p>
+            <p>Refreshers</p>
+            <p>Frappucino®<br>blendedbever ages</p>
+            <p>Hotchocolate<br>Lemonade & More</p>
+            <p>Bottled beverages</p>
+
+
+            <h2>food</h2>
+            <p>breakfast</p>
+            <p>treats</p>
+            <p>bakery</p>
+            <p>lunch</p>
+            <p>lite bites</p>
+
+
+            <h2>At home</h2>
+            <p>Wholebean</p>
+            <p>star bucksvia<br>instant</p>
+            <p>shopping bag</p>
+            
+        </div>
+         
+        <div class="imgdrinksmenu">
+            <h2>menu</h2>
+            <br><br>
+            <h2>drinks</h2>
+            <div class="proteinbever ages">
+                <br>
+                <img src="pro1.jpg" height=80px width=80px style="border-radius:50%"/>
+                <h3>protein beverages</h3>
+                <img src="hot1.jpg" height=80px width=80px style="border-radius:50%"/>
+                <h3>hot coffee</h3>  
+                <img src="cold1.jpg" height=80px width=80px style="border-radius:50%"/>
+                <h3>cold coffee</h3>
+                 <img src="hot2.jpg" height=80px width=80px style="border-radius:50%"/>
+                <h3>hot tea</h3>
+                 <img src="bottled.jpg" height=80px width=80px style="border-radius:50%"/>
+                <h3>bottled beverages</h3>
+                 </div>
+                 <br>
+                <h2>food</h2>
+                <br>
+                <div class="proteinbever ages">
+                    <br>
+                  <img src="break1.jpg" height=80px width=80px style="border-radius:50%"/>
+                <h3>breakfast</h3>
+                 <img src="backery1.jpg" height=80px width=80px style="border-radius:50%"/>
+                <h3>backery</h3>
+                 <img src="treats.jpg" height=80px width=80px style="border-radius:50%"/>
+                <h3>treats</h3>
+                 <img src="lunch1.jpg" height=80px width=80px style="border-radius:50%"/>
+                <h3>lunch</h3>
+                 <img src="lite.jpg" height=80px width=80px style="border-radius:50%"/>
+                <h3>lite bites</h3>
+
+                </div>
+
+            
+        </div>
+    </main>
+
+    <footer>
+
+<div class="lastbefore">
+
+
+<div class="aboutus">
+<h3>About Us</h3>
+<p>Our Company</p>
+<p>Our Coffee</p>
+<p>About starbucks</p>
+<p>Starbucks Archive</p>
+<p>investor relations</p>
+<p>Customer Service</p>
+<p>Contact Us</p>
+</div>
+
+<div class="careers">
+<h3>Careers</h3>
+<p>Culture and Values</p>
+<belonging at Starbucks</p>
+<p>collegeAchievement<br>Plan</p>
+<p>Alumini Community</p>
+<p>U.S.careers</p>
+<p>International careers</p>
+</div>
+
+<div class="socialimpact">
+<h3>Social Impact</h3>
+<p>Communities</p>
+<p>Starbucks foundation</p>
+<p>Sustainability</p>
+<p>Environmental and Social<br>Impact Reporting</p>
+</div>
+<div class="forbusiness">
+<h3>For Business  Partners</h3>
+<p>Landlord Support Center</p>
+<p>Suppliers</p>
+<p>Corporate Gift Card Sales</p>
+<p>Office and Foodservice<br>Coffee</p>
+</div>
+
+<div class="orderpickup">
+<h3>Order and pick Up</h3>
+<p>Orderon the App</p>
+<p>Orderon the Web</p>
+<p>Delivery</p>
+<p>Order and pick up<br>Options</p>
+<p>Explore and Find Coffee<br>for Home</p>
+</div>
+ 
+</div>
+
+
+
+
+<i class="fa-solid fa-wifi"></i>
+<i class="fa-brands fa-facebook"></i>
+<i class="fa-brands fa-square-pinterest"></i>
+<i class="fa-brands fa-instagram"></i>
+<i class="fa-brands fa-square-youtube"></i>
+<i class="fa-brands fa-square-x-twitter"></i>
+<br>
+<p>Privay Notice</p>
+<p>Consumer Health Privacy notice</p>
+<p>Terms of Use</p>
+<p>Do Not Sell or Share My Personal  Information</p>
+<p>CA Supply Chain Act</p>
+<p>Accessibility</p>
+<p>Cookie Preferences</p>
+<p>� 2025 Starbucks Coffee Company. All rights reserved.</p>
+
+</footer>
+<div class="fixedbar">
+        <label>for item availability</label>
+        <select id="chooseastore">
+        <option value="choose a store">choose a store</option>
+        <option value="chemmansery">chemmansery</option>
+         <option value="thuraipakkam">thuraipakkam</option>
+         <option value="mountroad">mountroad</option>   
+    </select>
+
+    </div>
+
+
+
+
+   </div>
+</body>
+</html>
